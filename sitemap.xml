@@ -4,13 +4,67 @@
 
   <url>
     <loc>https://lexiscale.com/</loc>
-    <lastmod>2026-04-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lexiscale.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://lexiscale.com/?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://lexiscale.com/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://lexiscale.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lexiscale.com/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lexiscale.com/?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexiscale.com/"/>
+  </url>
+
+  <url>
+    <loc>https://lexiscale.com/?lang=fr</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lexiscale.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lexiscale.com/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lexiscale.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lexiscale.com/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lexiscale.com/?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexiscale.com/"/>
+  </url>
+
+  <url>
+    <loc>https://lexiscale.com/?lang=es</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lexiscale.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lexiscale.com/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lexiscale.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lexiscale.com/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lexiscale.com/?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexiscale.com/"/>
+  </url>
+
+  <url>
+    <loc>https://lexiscale.com/?lang=pt</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lexiscale.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lexiscale.com/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lexiscale.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lexiscale.com/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lexiscale.com/?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexiscale.com/"/>
+  </url>
+
+  <url>
+    <loc>https://lexiscale.com/?lang=nl</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lexiscale.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lexiscale.com/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lexiscale.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lexiscale.com/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://lexiscale.com/?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexiscale.com/"/>
   </url>
 
 </urlset>
