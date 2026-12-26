@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" prefix="og: https://ogp.me/ns#">
+<html lang="en" data-mode="dark" prefix="og: https://ogp.me/ns#">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>/* day, unless the visitor switched to dark */
-  (function(){var m='';try{m=localStorage.getItem('lexiscale-mode')}catch(e){}if(m!=='dark')m='day';document.documentElement.setAttribute('data-mode',m)})()</script>
+  (function(){var m='';try{m=localStorage.getItem('lexiscale-mode')}catch(e){}if(m!=='day')m='dark';document.documentElement.setAttribute('data-mode',m)})()</script>
   <title>LexiScale | Localization &amp; AI Data Studio | 125+ Languages</title>
 
   <!-- ── Core SEO ───────────────────────────────────────── -->
@@ -6799,7 +6799,7 @@ var LX_LAND = "99ae2ue2uaeaube3e3e2uaeavue3e3efauaeav5e3ef5v3v2fauejabajavajavua
     reset();
   }
 
-  // ── day / dark mode: every visitor starts in day mode; the button's choice is remembered ──
+  // ── day / dark mode: every visitor starts in dark mode; the button's choice is remembered ──
   function initMode() {
     var b = $('#mode-btn'), KEY = 'lexiscale-mode'; if (!b) return;
     function now() { return root.getAttribute('data-mode') === 'dark' ? 'dark' : 'day'; }
@@ -6811,7 +6811,7 @@ var LX_LAND = "99ae2ue2uaeaube3e3e2uaeavue3e3efauaeav5e3ef5v3v2fauejabajavajavua
       if (doc.startViewTransition && !RM.matches) { try { var v = doc.startViewTransition(function () { set(m); }); if (v.ready) v.ready.catch(function () {}); if (v.finished) v.finished.catch(function () {}); return; } catch (e) {} }
       set(m);
     });
-    window.addEventListener('storage', function (e) { if (e.key === KEY) set(saved() || 'day'); });
+    window.addEventListener('storage', function (e) { if (e.key === KEY) set(saved() || 'dark'); });
     onLang(text);
   }
 
